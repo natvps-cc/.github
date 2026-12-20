@@ -8,6 +8,7 @@
 - **Client Area, REST API & Remote MCP Server:** [https://my.natvps.cc](https://my.natvps.cc) · [https://docs.natvps.cc/ai-agents](https://docs.natvps.cc/ai-agents)
 - **Documentation:** [https://docs.natvps.cc](https://docs.natvps.cc)
 - **Live 8-Node Network Looking Glass:** [https://natvps.cc/looking-glass](https://natvps.cc/looking-glass)
+- **Out-of-Band System Status Page:** [https://status.natvps.cc](https://status.natvps.cc)
 - **Toolkit, Benchmarks & Full Pricing Repo:** [natvps-cc/natvps](https://github.com/natvps-cc/natvps)
 
 ### Highlights
